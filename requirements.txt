@@ -1,0 +1,8 @@
+langchain>=0.3.0
+langchain-groq
+langchain-community
+langchain-text-splitters
+youtube-transcript-api
+youtube_search
+streamlit
+python-dotenv
